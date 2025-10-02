@@ -1,0 +1,69 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "4e4ce0c7d45cb7eb55f860941253f5ca",
+    "packages": [
+        {
+            "name": "tandrezone/nmcli-php",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/tandrezone/nmcli",
+                "reference": "a9912abcdf912ba7228d50b8273f0268e94734c5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/tandrezone/nmcli/zipball/a9912abcdf912ba7228d50b8273f0268e94734c5",
+                "reference": "a9912abcdf912ba7228d50b8273f0268e94734c5",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.4"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^9.0|^10.0|^11.0"
+            },
+            "default-branch": true,
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Tandrezone\\NmcliPhp\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Tiago",
+                    "email": "your-email@example.com"
+                }
+            ],
+            "description": "A comprehensive PHP wrapper for NetworkManager's nmcli command-line tool",
+            "keywords": [
+                "linux",
+                "network",
+                "networking",
+                "networkmanager",
+                "nmcli",
+                "wifi"
+            ],
+            "time": "2025-10-02T14:10:04+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "dev",
+    "stability-flags": {
+        "tandrezone/nmcli-php": 20
+    },
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.6.0"
+}

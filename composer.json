@@ -1,0 +1,19 @@
+{
+    "name": "tiago/setup",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Tiago\\Setup\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Tiago Andre",
+            "email": "tandrezone@gmail.com"
+        }
+    ],
+    "require": {
+        "tandrezone/nmcli-php": "dev-main"
+    },
+    "minimum-stability": "dev"
+}
